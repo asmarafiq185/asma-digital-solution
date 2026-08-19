@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Professional international digital services company providing Amazon VA, social media, Google Business, website development and digital advertising services.">
+<title>Digital Growth Partner | Amazon • Social Media • Web • Advertising</title>
+<style>
+:root{
+  --blue:#5b9df9; --blue2:#8bc6ff; --purple:#9b8cff; --ink:#172033;
+  --muted:#657189; --bg:#f7faff; --card:#ffffff; --line:#e8edf7;
+  --shadow:0 18px 50px rgba(50,80,130,.10); --radius:24px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65}
+a{text-decoration:none;color:inherit}
+.container{width:min(1160px,92%);margin:auto}
+.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.88);backdrop-filter:blur(16px);border-bottom:1px solid rgba(232,237,247,.8)}
+.nav-inner{height:76px;display:flex;align-items:center;justify-content:space-between}
+.logo{font-weight:900;font-size:20px;letter-spacing:-.5px}.logo span{color:var(--blue)}
+.nav-links{display:flex;gap:26px;font-size:14px;font-weight:700;color:#45516a}
+.nav-links a:hover{color:var(--blue)}
+.nav-btn,.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:14px;padding:13px 20px;font-weight:800;border:0;cursor:pointer}
+.nav-btn,.btn-primary{color:#fff;background:linear-gradient(135deg,var(--blue),var(--purple));box-shadow:0 12px 26px rgba(91,157,249,.24)}
+.btn-secondary{background:#fff;border:1px solid var(--line);color:var(--ink)}
+.hero{padding:95px 0 80px;overflow:hidden;position:relative;background:
+radial-gradient(circle at 80% 20%,rgba(155,140,255,.20),transparent 32%),
+radial-gradient(circle at 15% 30%,rgba(139,198,255,.20),transparent 30%),#fff}
+.hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:55px;align-items:center}
+.eyebrow{display:inline-flex;padding:7px 12px;border-radius:999px;background:#eef6ff;color:#397bcf;font-size:12px;font-weight:900;letter-spacing:.5px}
+h1{font-size:clamp(44px,6vw,76px);line-height:1.03;letter-spacing:-3px;margin:18px 0}
+.gradient-text{background:linear-gradient(135deg,#438df4,#8b7cf6);-webkit-background-clip:text;color:transparent}
+.hero p{font-size:18px;color:var(--muted);max-width:650px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0}
+.stats{display:flex;gap:30px;flex-wrap:wrap;color:#516078;font-size:13px}.stats strong{display:block;color:var(--ink);font-size:18px}
+.visual{min-height:430px;position:relative;display:grid;place-items:center}
+.orb{width:300px;height:300px;border-radius:50%;background:linear-gradient(145deg,#dff2ff,#eee7ff);box-shadow:inset 0 0 70px #fff,0 30px 80px rgba(91,157,249,.15);animation:float 5s ease-in-out infinite}
+.float-card{position:absolute;background:rgba(255,255,255,.9);border:1px solid var(--line);box-shadow:var(--shadow);padding:18px;border-radius:18px;font-weight:800;animation:float 4s ease-in-out infinite}
+.fc1{top:55px;left:5px}.fc2{right:0;top:135px;animation-delay:1s}.fc3{bottom:45px;left:45px;animation-delay:1.8s}
+@keyframes float{50%{transform:translateY(-10px)}}
+.section{padding:90px 0}.section-head{text-align:center;max-width:760px;margin:0 auto 45px}.section-head h2{font-size:42px;line-height:1.1;letter-spacing:-1.5px}.section-head p{color:var(--muted);margin-top:12px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:30px;box-shadow:0 10px 35px rgba(50,80,130,.06);transition:.3s}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.icon{width:52px;height:52px;display:grid;place-items:center;border-radius:16px;background:linear-gradient(135deg,#e9f5ff,#f0ebff);font-size:24px;margin-bottom:18px}
+.card h3{font-size:22px;margin-bottom:8px}.card p{color:var(--muted);font-size:14px}
+.tag{display:inline-block;margin-top:17px;padding:7px 10px;border-radius:999px;background:#f2f6fc;color:#52627c;font-size:11px;font-weight:800}
+.service{padding:90px 0;border-top:1px solid var(--line)}
+.service:nth-of-type(even){background:#fff}
+.service-grid{display:grid;grid-template-columns:.75fr 1.25fr;gap:50px;align-items:start}
+.service h2{font-size:44px;line-height:1.08;letter-spacing:-1.5px;margin:12px 0}
+.service .lead{color:var(--muted);font-size:17px}
+.team{margin-top:24px;padding:18px;background:linear-gradient(135deg,#eef7ff,#f6f1ff);border-radius:18px;border:1px solid #e7ecf8}
+.team b{display:block}.team small{color:var(--muted)}
+.feature-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.feature{background:#fff;border:1px solid var(--line);border-radius:17px;padding:18px}.feature h4{font-size:15px;margin-bottom:5px}.feature p{font-size:13px;color:var(--muted)}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.pill{font-size:12px;font-weight:800;background:#f3f6fb;padding:8px 11px;border-radius:999px;color:#53627a}
+.process{display:grid;grid-template-columns:repeat(5,1fr);gap:15px}.step{text-align:center;padding:24px 14px;background:#fff;border:1px solid var(--line);border-radius:18px}.num{font-size:12px;font-weight:900;color:var(--blue)}.step h4{margin:7px 0}.step p{font-size:12px;color:var(--muted)}
+.why{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.why .card{padding:24px}
+.faq{max-width:820px;margin:auto}.faq details{background:#fff;border:1px solid var(--line);border-radius:16px;margin:10px 0;padding:18px 20px}.faq summary{font-weight:800;cursor:pointer}.faq p{color:var(--muted);margin-top:10px}
+.contact{background:linear-gradient(135deg,#eaf6ff,#f1edff);padding:75px 0}.contact-box{background:#fff;border:1px solid #e6ebf5;border-radius:30px;padding:45px;display:grid;grid-template-columns:1fr 1fr;gap:40px;box-shadow:var(--shadow)}
+form{display:grid;gap:12px}input,textarea{width:100%;padding:14px 15px;border:1px solid var(--line);border-radius:13px;font:inherit;outline:none}input:focus,textarea:focus{border-color:#9bc5ff;box-shadow:0 0 0 4px #edf6ff}textarea{min-height:125px;resize:vertical}
+footer{background:#fff;border-top:1px solid var(--line);padding:35px 0}.footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:var(--muted);font-size:13px}
+.float-wa{position:fixed;right:22px;bottom:22px;z-index:60;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:#25d366;color:#fff;font-size:25px;box-shadow:0 12px 30px rgba(37,211,102,.28)}
+.mobile-menu{display:none}
+@media(max-width:900px){
+ .nav-links{display:none}.mobile-menu{display:block;background:none;border:0;font-size:24px}
+ .hero-grid,.service-grid,.contact-box{grid-template-columns:1fr}.visual{min-height:330px}
+ .cards,.why{grid-template-columns:1fr}.process{grid-template-columns:repeat(2,1fr)}
+ .service h2{font-size:36px}
+}
+@media(max-width:600px){
+ h1{letter-spacing:-2px}.section{padding:65px 0}.hero{padding:65px 0}
+ .feature-grid{grid-template-columns:1fr}.process{grid-template-columns:1fr}.contact-box{padding:28px}
+ .orb{width:230px;height:230px}.fc1{left:0}.fc2{right:-5px}.fc3{left:10px}
+}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="container nav-inner">
+    <a class="logo" href="#">Digital<span>Growth</span></a>
+    <div class="nav-links">
+      <a href="#services">Services</a><a href="#teams">Teams</a><a href="#process">Process</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
+    </div>
+    <a class="nav-btn" href="https://wa.me/923346696623" target="_blank">WhatsApp</a>
+    <button class="mobile-menu" onclick="alert('Use the section links by scrolling on mobile.')">☰</button>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow">INTERNATIONAL DIGITAL SERVICES COMPANY</span>
+      <h1>Your Complete <span class="gradient-text">Digital Growth Partner</span></h1>
+      <p>Amazon Management • Social Media Management • Google Business • Website Development • Digital Advertising</p>
+      <p style="margin-top:12px">We help businesses, brands and entrepreneurs build, manage and grow their online presence with experienced professional teams.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="#contact">Get Started →</a>
+        <a class="btn btn-secondary" href="https://wa.me/923346696623" target="_blank">Contact Us on WhatsApp</a>
+      </div>
+      <div class="stats">
+        <div><strong>5+ Years</strong>Experience</div><div><strong>International</strong>Services</div><div><strong>3 Teams</strong>Specialized Experts</div>
+      </div>
+    </div>
+    <div class="visual">
+      <div class="orb"></div>
+      <div class="float-card fc1">🛒 Amazon Growth</div>
+      <div class="float-card fc2">📈 Digital Advertising</div>
+      <div class="float-card fc3">🌐 Web + Local SEO</div>
+    </div>
+  </div>
+</header>
+
+<section class="section" id="services">
+  <div class="container">
+    <div class="section-head"><span class="eyebrow">WHAT WE DO</span><h2>One Company. Three Expert Teams.</h2><p>Complete digital business solutions under one professional international agency.</p></div>
+    <div class="cards">
+      <div class="card"><div class="icon">🛒</div><h3>Amazon VA</h3><p>Complete Amazon support including research, sourcing, listings, SEO, PPC, account management, inventory and brand growth.</p><span class="tag">Asma Rafiq Team</span></div>
+      <div class="card"><div class="icon">📱</div><h3>Social + Google</h3><p>Social media management, content, engagement, Google Business Profile, local SEO, reviews and performance reporting.</p><span class="tag">Absar Allam Team</span></div>
+      <div class="card"><div class="icon">💻</div><h3>Web + Advertising</h3><p>Professional websites, e-commerce, SEO, Google Ads, Meta Ads, lead generation, analytics and campaign optimization.</p><span class="tag">Dedicated Professional Team</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="service" id="teams">
+  <div class="container service-grid">
+    <div>
+      <span class="eyebrow">SERVICE 01</span><h2>Complete Amazon Virtual Assistant Services</h2>
+      <p class="lead">End-to-end Amazon support for sellers, brands and businesses — from product research to PPC and account growth.</p>
+      <div class="team"><b>Asma Rafiq Team</b><small>5+ Years Amazon Experience</small></div>
+      <a class="btn btn-primary" style="margin-top:20px" href="https://wa.me/923346696623" target="_blank">Grow Your Amazon Business</a>
+    </div>
+    <div>
+      <div class="feature-grid">
+        <div class="feature"><h4>🔎 Product Research</h4><p>Product hunting, niche research, demand, competition, BSR and profitability analysis.</p></div>
+        <div class="feature"><h4>📦 Sourcing</h4><p>Supplier, manufacturer, Alibaba and wholesale research with MOQ and cost analysis.</p></div>
+        <div class="feature"><h4>✍️ Listings & SEO</h4><p>Titles, bullets, descriptions, backend keywords, listing audits and conversion optimization.</p></div>
+        <div class="feature"><h4>📊 PPC Management</h4><p>Sponsored campaigns, targeting, bids, budgets, search terms, ACOS, ROAS and TACOS.</p></div>
+        <div class="feature"><h4>🏷️ Brand Management</h4><p>Brand Registry assistance, A+ content, Brand Store support and growth strategy.</p></div>
+        <div class="feature"><h4>📦 FBA & Inventory</h4><p>Restock planning, shipment planning, fee analysis, forecasting and slow-moving inventory.</p></div>
+        <div class="feature"><h4>🧾 Account Management</h4><p>Seller Central, sales, orders, customer service, cases, account health and performance.</p></div>
+        <div class="feature"><h4>🚀 Launch & Ranking</h4><p>Launch planning, keyword strategy, PPC launch, conversion and ranking strategy.</p></div>
+      </div>
+      <div class="pills"><span class="pill">Private Label</span><span class="pill">Wholesale</span><span class="pill">OA</span><span class="pill">RA</span><span class="pill">FBA</span><span class="pill">FBM</span><span class="pill">Gated</span><span class="pill">Ungated</span><span class="pill">Amazon SEO</span><span class="pill">PPC</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="service">
+  <div class="container service-grid">
+    <div>
+      <span class="eyebrow">SERVICE 02</span><h2>Social Media & Google Business Management</h2>
+      <p class="lead">Build a consistent, professional online presence with content, daily management, engagement and local visibility strategies.</p>
+      <div class="team"><b>Absar Allam Team</b><small>5+ Years Experience</small></div>
+      <a class="btn btn-primary" style="margin-top:20px" href="https://wa.me/923346696623" target="_blank">Get Found on Google</a>
+    </div>
+    <div>
+      <div class="feature-grid">
+        <div class="feature"><h4>📱 Social Media</h4><p>Facebook, Instagram, LinkedIn, TikTok, YouTube, Pinterest, X, Snapchat and Threads.</p></div>
+        <div class="feature"><h4>🗓️ Daily Content</h4><p>Content calendars, daily posts, captions, hashtags, graphics, reels, stories and scheduling.</p></div>
+        <div class="feature"><h4>💬 Engagement</h4><p>Comments, DMs, audience engagement, community management and brand awareness.</p></div>
+        <div class="feature"><h4>📣 Meta Ads</h4><p>Lead generation, traffic, engagement, conversion, retargeting and campaign optimization.</p></div>
+        <div class="feature"><h4>📍 Google Business Profile</h4><p>Setup, categories, services, products, hours, website integration and Maps management.</p></div>
+        <div class="feature"><h4>⭐ Reviews</h4><p>Review monitoring, professional replies, reputation management and customer engagement.</p></div>
+        <div class="feature"><h4>📌 Local SEO</h4><p>Local keywords, competitor research, Maps SEO, NAP and local visibility strategy.</p></div>
+        <div class="feature"><h4>📈 Analytics</h4><p>Search performance, calls, directions, clicks, queries, insights and monthly reporting.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="service">
+  <div class="container service-grid">
+    <div>
+      <span class="eyebrow">SERVICE 03</span><h2>Website Development & Digital Advertising</h2>
+      <p class="lead">Modern websites and performance-focused advertising designed to represent your brand and generate measurable growth.</p>
+      <div class="team"><b>Dedicated Website Development & Advertising Team</b><small>5+ Years Experience</small></div>
+      <a class="btn btn-primary" style="margin-top:20px" href="#contact">Build Your Website</a>
+    </div>
+    <div>
+      <div class="feature-grid">
+        <div class="feature"><h4>🌐 Business Websites</h4><p>Corporate, agency, service-based, local business and personal brand websites.</p></div>
+        <div class="feature"><h4>🛍️ E-Commerce</h4><p>Stores, products, categories, cart, checkout, payments, accounts and order management.</p></div>
+        <div class="feature"><h4>🎨 UI/UX</h4><p>Clean layouts, responsive design, attractive hero sections, forms and conversion-focused CTAs.</p></div>
+        <div class="feature"><h4>⚡ Performance</h4><p>Fast loading, mobile optimization, image optimization and professional animations.</p></div>
+        <div class="feature"><h4>🔍 Website SEO</h4><p>SEO structure, keywords, meta tags, headings, internal linking, Analytics and Search Console.</p></div>
+        <div class="feature"><h4>📢 Google Ads</h4><p>Search, Display, YouTube, lead generation, conversion and retargeting campaigns.</p></div>
+        <div class="feature"><h4>📣 Meta Ads</h4><p>Facebook and Instagram advertising, audiences, creatives, conversion and optimization.</p></div>
+        <div class="feature"><h4>📊 Tracking & Reporting</h4><p>Conversion tracking, analytics, campaign monitoring, optimization and reporting.</p></div>
+      </div>
+      <div class="pills"><span class="pill">Website</span><span class="pill">E-Commerce</span><span class="pill">SEO</span><span class="pill">Google Ads</span><span class="pill">Meta Ads</span><span class="pill">Lead Generation</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="process">
+  <div class="container">
+    <div class="section-head"><span class="eyebrow">OUR PROCESS</span><h2>Simple, Professional & Growth-Focused</h2></div>
+    <div class="process">
+      <div class="step"><span class="num">01</span><h4>Consultation</h4><p>Understand your business and requirements.</p></div>
+      <div class="step"><span class="num">02</span><h4>Strategy</h4><p>Create a customized plan with the right team.</p></div>
+      <div class="step"><span class="num">03</span><h4>Execution</h4><p>Professionals start managing, developing or promoting.</p></div>
+      <div class="step"><span class="num">04</span><h4>Optimization</h4><p>Monitor performance and continuously improve.</p></div>
+      <div class="step"><span class="num">05</span><h4>Growth</h4><p>Build stronger visibility and long-term growth.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head"><span class="eyebrow">WHY CHOOSE US</span><h2>Complete Digital Solutions Under One Company</h2></div>
+    <div class="why">
+      <div class="card"><div class="icon">🏆</div><h3>5+ Years Experience</h3><p>Professional experience across Amazon, social media, Google Business, web development and advertising.</p></div>
+      <div class="card"><div class="icon">👥</div><h3>Dedicated Teams</h3><p>Specialized teams for each service provide focused and professional support.</p></div>
+      <div class="card"><div class="icon">🌍</div><h3>International Services</h3><p>Professional digital services for businesses and clients internationally.</p></div>
+      <div class="card"><div class="icon">🔗</div><h3>Complete Solutions</h3><p>Amazon, social, Google Business, websites, SEO and advertising under one company.</p></div>
+      <div class="card"><div class="icon">🤝</div><h3>Professional Communication</h3><p>Clear communication, regular updates and structured project management.</p></div>
+      <div class="card"><div class="icon">📈</div><h3>Business Growth Focus</h3><p>We focus on building a stronger digital presence and supporting sustainable growth.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="faq">
+  <div class="container">
+    <div class="section-head"><span class="eyebrow">FAQ</span><h2>Frequently Asked Questions</h2></div>
+    <div class="faq">
+      <details><summary>Do you provide services internationally?</summary><p>Yes. Our teams provide professional digital services to businesses and clients internationally.</p></details>
+      <details><summary>Can I hire one service or multiple services?</summary><p>Yes. You can choose one specialized service or combine Amazon, social media, Google Business, website and advertising services.</p></details>
+      <details><summary>How do I get started?</summary><p>Contact us on WhatsApp, tell us about your business and requirements, and the relevant team will guide you through the next steps.</p></details>
+      <details><summary>Do you provide ongoing management?</summary><p>Yes. Our services can be structured around ongoing management, monitoring, optimization and reporting.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="container contact-box">
+    <div>
+      <span class="eyebrow">LET'S GROW TOGETHER</span>
+      <h2 style="font-size:42px;line-height:1.1;margin:16px 0">Ready to Grow Your Business?</h2>
+      <p style="color:var(--muted)">Let our experienced international teams handle your digital business while you focus on growth.</p>
+      <div class="pills"><span class="pill">Amazon VA</span><span class="pill">Social Media</span><span class="pill">Google Business</span><span class="pill">Website Development</span><span class="pill">Digital Advertising</span></div>
+      <a class="btn btn-primary" style="margin-top:24px" href="https://wa.me/923346696623" target="_blank">Start Your Project Today →</a>
+    </div>
+    <form onsubmit="sendWhatsApp(event)">
+      <input id="name" required placeholder="Your Name">
+      <input id="email" type="email" placeholder="Email Address">
+      <input id="service" placeholder="Service You Need">
+      <textarea id="message" required placeholder="Tell us about your project"></textarea>
+      <button class="btn btn-primary" type="submit">Send via WhatsApp</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="container footer-row">
+    <div><strong>Professional International Digital Services Company</strong><br>Amazon VA | Social Media | Google Business | Website Development | Digital Advertising</div>
+    <div>WhatsApp: <a href="https://wa.me/923346696623" target="_blank">03346696623</a><br>© 2026 All Rights Reserved.</div>
+  </div>
+</footer>
+
+<a class="float-wa" href="https://wa.me/923346696623" target="_blank" aria-label="WhatsApp">◉</a>
+
+<script>
+function sendWhatsApp(e){
+  e.preventDefault();
+  const n=document.getElementById('name').value;
+  const em=document.getElementById('email').value;
+  const s=document.getElementById('service').value;
+  const m=document.getElementById('message').value;
+  const text=`Hello, I would like to discuss a project.%0A%0AName: ${encodeURIComponent(n)}%0AEmail: ${encodeURIComponent(em)}%0AService: ${encodeURIComponent(s)}%0AProject: ${encodeURIComponent(m)}`;
+  window.open('https://wa.me/923346696623?text='+text,'_blank');
+}
+</script>
+</body>
+</html>
